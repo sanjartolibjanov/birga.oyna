@@ -15,9 +15,18 @@ Har videoda 4 do'st bor: Sanjar, Ismoil, Samandar, Hadicha.
 
 | № | Fayl | O'yin | Uzunligi | Tavsiya vaqti |
 |---|---|---|---|---|
-| 1 | `oy-reels.mp4` | Oyni tozalash | 13.4 s | 12:30 |
-| 2 | `pul-reels.mp4` | Millionlarni yo'q qilish | 13.4 s | 17:30 |
-| 3 | `qor-reels-2.mp4` | O'zbekistonni qordan tozalash | 12.9 s | 20:30 |
+| 1 | `oy-reels.mp4` | Oyni tozalash | 17.4 s | 12:30 |
+| 2 | `pul-reels.mp4` | Millionlarni yo'q qilish | 17.4 s | 17:30 |
+| 3 | `qor-reels-2.mp4` | O'zbekistonni qordan tozalash | 16.9 s | 20:30 |
+
+## Har bir video oxirida (4 s): profil havolasi
+
+Instagram profilingiz (birga.telegramda.oyna) toza ko'rinishda chiqadi: logotip, bio va `t.me/pul_topar_oyinlarbot` havolasi.
+Havola yonib turadi, barmoq uni bosadi. Tepada «👇 Oʻyinga qoʻshilish — juda oson» yozuvi bor.
+
+**Ovoz uchun matn (prompt):**
+
+> O'yinga qo'shilish uchun profildagi havolani bosing!
 
 To'g'ridan-to'g'ri havolalar (Instagram API uchun):
 
