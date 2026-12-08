@@ -1,0 +1,134 @@
+# Ertangi 3 ta rels: promptlar va matnlar
+
+Asosiy g'oya: **do'stlar bilan birga, gaplashib, kulishib o'ynash qiziq.**
+Har videoda 4 do'st bor: Sanjar, Ismoil, Samandar, Hadicha.
+
+## Ovoz sozlamalari (ElevenLabs)
+
+| Sozlama | Qiymat |
+|---|---|
+| Ovoz | **Asilbek - Ads** (`fytsqG6MLzC2aCSw7MLa`) |
+| Model | `eleven_v4` |
+| Format | mp3, video ichida -15 LUFS ga keltirilgan |
+
+## Joylash tartibi
+
+| № | Fayl | O'yin | Uzunligi | Tavsiya vaqti |
+|---|---|---|---|---|
+| 1 | `oy-reels.mp4` | Oyni tozalash | 13.4 s | 12:30 |
+| 2 | `pul-reels.mp4` | Millionlarni yo'q qilish | 13.4 s | 17:30 |
+| 3 | `qor-reels-2.mp4` | O'zbekistonni qordan tozalash | 12.9 s | 20:30 |
+
+To'g'ridan-to'g'ri havolalar (Instagram API uchun):
+
+- https://raw.githubusercontent.com/sanjartolibjanov/birga.oyna/main/ertaga/oy-reels.mp4
+- https://raw.githubusercontent.com/sanjartolibjanov/birga.oyna/main/ertaga/pul-reels.mp4
+- https://raw.githubusercontent.com/sanjartolibjanov/birga.oyna/main/ertaga/qor-reels-2.mp4
+
+---
+
+## 1. «Oyni tozalash» — `oy-reels.mp4`
+
+**Ovoz uchun matn (prompt):**
+
+> Do'stlaringiz bilan Oyga chiqing! Mikrofonni yoqing — gaplashib, kulishib, birga changni supuring. Kim ko'proq tozalaydi? Telegramda hoziroq o'ynang!
+
+**Sahnalar:**
+
+| Vaqt | Ekranda | Yozuv |
+|---|---|---|
+| 0–2.4 s | 4 kosmonavt Oy yuzasida yonma-yon yuribdi, ustida ismlari | **Do'stlaringiz bilan Oyga chiqing!** |
+| 2.4–3.6 s | Sanjarga yaqin plan, «🎙 Sanjar · mikrofon yoqildi» | Mikrofonni yoqing |
+| 3.6–7 s | Navbat bilan gapirishadi: Ismoil → Hadicha → Samandar (ismi yashil bo'ladi) | gaplashib, kulishib, birga changni supuring |
+| 7–8.5 s | Tepadan ko'rinish va «KIM KOʻPROQ?» jadvali (kg) | Kim ko'proq tozalaydi? |
+| 8.5–10.5 s | Keng plan, tozalangan izlar | Telegramda hoziroq o'ynang! |
+| 10.5 s → | Yakuniy karta: 🌕 Oyni tozalash · 🎙 Ovozli chat · 👥 4 kishigacha · 🚀 Bepul | Telegramda doʻstlar bilan oʻynang |
+
+**Instagram matni:**
+
+```
+🌕 Do'stlaringiz bilan Oyga chiqdingizmi?
+
+Mikrofonni yoqing, gaplashing, kuling va Oy changini birga supuring 🧹
+Kim ko'proq tozalaydi — bellashing! 🏆
+
+🎙 O'yin ichida ovozli chat
+👥 4 kishigacha birga
+🚀 Bepul, Telegramning o'zida
+
+👉 Profildagi havola orqali kiring va do'stingizni belgilang 👇
+
+#telegramoyin #oyinlar #dostlarbilan #uzbekistan #oyin #reels #ovozlichat #kosmos #oy #oʻyin
+```
+
+---
+
+## 2. «Millionlarni yo'q qilish» — `pul-reels.mp4`
+
+**Ovoz uchun matn (prompt):**
+
+> Bank yerto'lasi millionlab eski pulga to'lib ketdi! Do'stlaringizni chaqiring, mikrofonda gaplashib, birga maydalang. Yashirin oltinni kim birinchi topadi? Telegramda bepul o'ynang!
+
+**Sahnalar:**
+
+| Vaqt | Ekranda | Yozuv |
+|---|---|---|
+| 0–3.7 s | Ulkan banknot tog'i ustidan kamera uchadi, Sanjar pul kurayapti | **Bank yerto'lasi millionlab eski pulga to'lib ketdi!** |
+| 3.7–5.2 s | Ismoil, Samandar, Hadicha yugurib kelishadi, ustida ismlari | Do'stlaringizni chaqiring |
+| 5.2–7.7 s | Aylanuvchi kamera, navbat bilan gapirishadi (🎙 belgi, yashil ism) | mikrofonda gaplashib, birga maydalang |
+| 7.7–10.1 s | Hadicha kurayapti → oltin quyma chiqadi, «Hadicha: “Oltin topdim!”» | Yashirin oltinni kim birinchi topadi? |
+| 10.1 s → | Yakuniy karta: 💵 Millionlarni yoʻq qilish · 🎙 Ovozli chat · 👥 Doʻstlar bilan · 🪙 Oltin quymalar | Telegramda doʻstlar bilan oʻynang |
+
+**Instagram matni:**
+
+```
+💵 Bank yerto'lasi millionlab eski pulga to'lib ketdi!
+
+Do'stlaringizni chaqiring, mikrofonda gaplashib, kulishib birga maydalang 🎙😂
+Uyum ichida oltin quymalar yashiringan — kim birinchi topadi? 🪙
+
+🎙 Ovozli chat
+👥 Do'stlar bilan bitta xonada
+🆓 Bepul, Telegramda
+
+👉 Profildagi havola orqali kiring. Kim bilan o'ynaysiz? Belgilang 👇
+
+#telegramoyin #oyinlar #dostlarbilan #uzbekistan #pul #million #oltin #reels #ovozlichat #oʻyin
+```
+
+---
+
+## 3. «O'zbekistonni qordan tozalash» (2-video) — `qor-reels-2.mp4`
+
+> Eslatma: bu o'yinda o'yin ichidagi mikrofon **yo'q**, shuning uchun videoda mikrofon va'da qilinmagan. Urg'u: birga, har kim o'z mashinasida, bellashuv.
+
+**Ovoz uchun matn (prompt):**
+
+> Qor yog'di — do'stlar, yig'iling! Har kim o'z mashinasida, birgalikda butun tumanni tozalaymiz. Kim ko'proq qor kuradi — bellashing! Telegramda do'stlaringiz bilan kiring!
+
+**Sahnalar:**
+
+| Vaqt | Ekranda | Yozuv |
+|---|---|---|
+| 0–2.7 s | 4 mashina yonma-yon turibdi, chiroqlari yonib, ustida ismlar | **Qor yog'di — do'stlar, yig'iling!** |
+| 2.7–4.3 s | Mashinalar birdan yo'lga chiqadi, yon tomondan plan | Har kim o'z mashinasida |
+| 4.3–6.8 s | Ortdan keng plan: 4 ta toza yo'lak qolyapti | birgalikda butun tumanni tozalaymiz |
+| 6.8–9.4 s | Tepadan ko'rinish + «KIM KOʻPROQ QOR KURADI?» jadvali | Kim ko'proq qor kuradi — bellashing! |
+| 9.4 s → | Yakuniy karta: ❄️ Oʻzbekistonni qordan tozalash · 🚜 4 doʻst — 4 mashina · 🗺 Oʻz tumaningiz · 🏆 Bellashuv | Telegramda doʻstlar bilan oʻynang |
+
+**Instagram matni:**
+
+```
+❄️ Qor yog'di — do'stlar, yig'iling!
+
+Har kim o'z mashinasida 🚜 birgalikda butun tumanni qordan tozalaymiz.
+Kim ko'proq qor kuradi? Bellashing! 🏆
+
+🗺 O'z viloyatingiz, o'z tumaningiz
+👥 Do'stlar bilan birga
+🆓 Bepul, Telegramda
+
+👉 Profildagi havola orqali kiring. Qaysi tumandansiz? Izohda yozing 👇
+
+#telegramoyin #oyinlar #dostlarbilan #uzbekistan #qor #toshkent #reels #mashina #oʻyin #qish
+```
