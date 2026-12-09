@@ -141,3 +141,41 @@ Kim ko'proq qor kuradi? Bellashing! 🏆
 
 #telegramoyin #oyinlar #dostlarbilan #uzbekistan #qor #toshkent #reels #mashina #oʻyin #qish
 ```
+
+---
+
+## 4. «O'zbekistonni qordan tozalash» (3-video) — `qor-reels-3.mp4`
+
+Uzunligi 25 s. Oxirgi jumla profil sahnasi ustida aytiladi (alohida «yakun» klipi qo'shilmagan, chunki chaqiriq matnning o'zida bor).
+
+**Ovoz uchun matn (prompt):**
+
+> Mana bu o'yinda siz do'stlaringiz bilan birga O'zbekistonni qordan tozalaysiz. Kirganingizda viloyat va tumanni tanlaysiz, va o'z tumaningizni do'stlaringiz bilan qordan tozalaysiz. Boshida sizda oddiy kurak bo'ladi. Qorni tozalab, yangi anjomlar va mashinalar sotib olasiz. O'yinga qo'shilish uchun hoziroq kommentga plyus qoldiring, yoki profildagi havolani bosing!
+
+(Ovozda «+» to'g'ri o'qilishi uchun «plyus» deb yozilgan; ekranda «+» chiqadi.)
+
+**Sahnalar:**
+
+| Vaqt | Ekranda | Yozuv |
+|---|---|---|
+| 0–5.1 s | 4 do'st 4 mashinada qor tozalayapti | Mana bu o'yinda siz do'stlaringiz bilan birga O'zbekistonni qordan tozalaysiz. |
+| 5.1–8.2 s | O'yinning haqiqiy tanlash oynasi: xaritada Toshkent → Yunusobod → «Shu tumanga borish» | Kirganingizda viloyat va tumanni tanlaysiz, |
+| 8.2–12.1 s | Tepadan ko'rinish, «📍 Yunusobod tumani · Toshkent» | va o'z tumaningizni do'stlaringiz bilan qordan tozalaysiz. |
+| 12.1–15.6 s | O'yinchi piyoda, oddiy kurak bilan qor kurayapti | Boshida sizda oddiy kurak bo'ladi. Qorni tozalab, |
+| 15.6–18.75 s | Do'kon: «Kuraklar», keyin «Mashinalar» bo'limi | yangi anjomlar va mashinalar sotib olasiz. |
+| 18.75–25 s | Profil sahnasi: kommentda «+», javobda havola, keyin barmoq profil havolasini bosadi | O'yinga qo'shilish uchun hoziroq kommentga + qoldiring, yoki profildagi havolani bosing! |
+
+**Instagram matni:**
+
+```
+❄️ O'zbekistonni qordan tozalaymizmi?
+
+Viloyat va tumaningizni tanlang, do'stlaringiz bilan birga o'z tumaningizni qordan tozalang 🚜
+Boshida oddiy kurak — keyin yangi anjomlar va mashinalar! 💪
+
+👉 Havola kerakmi? Kommentga + yozing yoki profildagi havolani bosing 👇
+
+#telegramoyin #oyinlar #dostlarbilan #uzbekistan #qor #toshkent #reels #mashina #oʻyin #qish
+```
+
+Havola: https://raw.githubusercontent.com/sanjartolibjanov/birga.oyna/main/ertaga/qor-reels-3.mp4
