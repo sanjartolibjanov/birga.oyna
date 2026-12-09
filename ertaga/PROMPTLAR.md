@@ -215,3 +215,101 @@ Avval kurak, keyin katta qor tozalash mashinalari 🚜💰
 ```
 
 Havola: https://raw.githubusercontent.com/sanjartolibjanov/birga.oyna/main/ertaga/qor-reels-4.mp4
+
+---
+
+# «Mana bu o'yinda» — do'stlar bilan ulanib o'ynash (10-dekabr uchun, har o'yinga bittadan)
+
+Uchala videoda bir xil g'oya bor: do'stingizni chaqirasiz, u bir bosishda sizga ulanadi va birga o'ynaysiz.
+Hammasi o'yinning haqiqiy oynalari bilan ko'rsatiladi: do'stlar paneli, taklif oynasi va «✅ ulandi» yozuvi.
+Oxirida profil sahnasi bor: kommentda «+», barmoq havolani bosadi.
+
+## 6. Oy — `oy-reels-2.mp4` (22 s)
+
+**Ovoz uchun matn:**
+
+> Mana bu o'yinda do'stlaringiz bilan birga Oyga chiqasiz! Do'stingizga taklif yuboring — u bir bosishda sizning Oyingizga ulanadi. Mikrofonni yoqing: gaplashib, kulishib, Oy changini birga supuring. Kim ko'proq tozalaydi — bellashing! O'yinga qo'shilish uchun hoziroq kommentga plyus qoldiring yoki profildagi havolani bosing!
+
+| Vaqt | Ekranda |
+|---|---|
+| 0–3.8 s | 4 astronavt Oyda birga chang supuryapti |
+| 3.8–5.5 s | «Birga o'ynash» paneli, «Hammasini Oyga chaqirish» bosiladi |
+| 5.5–7.0 s | Ismoilning telefonida taklif: «🚀 Boraman» |
+| 7.0–8.6 s | Do'stlar paydo bo'ladi: «✅ Ismoil Oyingizga ulandi» |
+| 8.6–13.6 s | Ovozli chat: kim gapirayotgani ko'rinadi |
+| 13.6–16 s | Tepadan ko'rinish, «KIM KO'PROQ?» jadvali |
+| 16–22 s | Profil sahnasi |
+
+```
+🌕 Do'stlar bilan birga Oyga chiqamiz!
+
+Taklif yuboring — do'stingiz bir bosishda Oyingizga ulanadi 🚀
+Mikrofonda gaplashib, kulishib, Oy changini birga supuramiz 🎙😂
+Kim ko'proq tozalaydi? 🏆
+
+👉 O'ynash uchun kommentga + yozing yoki profildagi havolani bosing 👇
+
+#telegramoyin #oyinlar #dostlarbilan #uzbekistan #oy #kosmos #reels #oʻyin #birga
+```
+
+Havola: https://raw.githubusercontent.com/sanjartolibjanov/birga.oyna/main/ertaga/oy-reels-2.mp4
+
+## 7. Pul — `pul-reels-2.mp4` (20 s)
+
+**Ovoz uchun matn:**
+
+> Mana bu o'yinda do'stlaringiz bilan bitta xonada millionlab pullarni maydalaysiz! Do'stingizni chaqiring — u darhol yoningizga ulanadi. Mikrofonda gaplashib, kulishib, birga oltin quymalarni qidiring. Kim birinchi topadi? O'yinga qo'shilish uchun hoziroq kommentga plyus qoldiring yoki profildagi havolani bosing!
+
+| Vaqt | Ekranda |
+|---|---|
+| 0–5.2 s | Yaqindan pul maydalash, kamera ko'tarilib 4 do'stni ko'rsatadi |
+| 5.2–6.6 s | «Do'stlar bilan o'ynash» paneli, «Hammasini chaqirish» bosiladi |
+| 6.6–7.4 s | Ismoilning telefonida taklif: «Boraman» |
+| 7.4–8.7 s | Do'stlar kirib keladi: «✅ Ismoil xonangizga ulandi» |
+| 8.7–13 s | Ovozli chat bilan aylanma kamera |
+| 13–14.3 s | «🪙 Hadicha oltin topdi!» |
+| 14.3–20 s | Profil sahnasi |
+
+```
+💸 Do'stlar bilan bitta xonada millionlarni maydalaymiz!
+
+Do'stingizni chaqiring — u darhol yoningizga ulanadi 👥
+Mikrofonda gaplashib, kulishib, oltin quymalarni qidiramiz 🎙🪙
+Kim birinchi topadi? 🏆
+
+👉 O'ynash uchun kommentga + yozing yoki profildagi havolani bosing 👇
+
+#telegramoyin #oyinlar #dostlarbilan #uzbekistan #pul #million #reels #oʻyin #birga
+```
+
+Havola: https://raw.githubusercontent.com/sanjartolibjanov/birga.oyna/main/ertaga/pul-reels-2.mp4
+
+## 8. Qor — `qor-reels-5.mp4` (20 s)
+
+O'yin ichida mikrofon yo'q, shuning uchun bu videoda ovozli chat ko'rsatilmaydi.
+
+**Ovoz uchun matn:**
+
+> Mana bu o'yinda do'stlaringiz bilan bitta tumanda birga qor tozalaysiz! Do'stingizni chaqiring — u sizning tumaningizga ulanadi va yoningizda paydo bo'ladi. Birga ishlasangiz — tezroq tozalaysiz va ko'proq pul topasiz! O'yinga qo'shilish uchun hoziroq kommentga plyus qoldiring yoki profildagi havolani bosing!
+
+| Vaqt | Ekranda |
+|---|---|
+| 0–4.65 s | Yangi joy: ko'p qavatli uy oldidagi hovli, 4 do'st kurak bilan qor tozalayapti |
+| 4.65–6.0 s | «Do'stlar bilan kurash» paneli, «Hammasini tumanimga chaqirish» bosiladi |
+| 6.0–7.6 s | Ismoilning telefonida taklif: «Boraman» |
+| 7.6–10 s | Do'stlar yoningizda paydo bo'ladi: «✅ Ismoil tumaningizga ulandi» |
+| 10–14.3 s | Kamera ko'tariladi, 4 kishining umumiy puli o'sadi, «+250 / +500» |
+| 14.3–20 s | Profil sahnasi |
+
+```
+❄️ Do'stlar bilan bitta tumanda qor tozalaymiz!
+
+Do'stingizni chaqiring — u tumaningizga ulanib, yoningizda paydo bo'ladi 👥
+Birga ishlasangiz — tezroq tozalaysiz va ko'proq pul topasiz 💰
+
+👉 O'ynash uchun kommentga + yozing yoki profildagi havolani bosing 👇
+
+#telegramoyin #oyinlar #dostlarbilan #uzbekistan #qor #toshkent #reels #oʻyin #qish
+```
+
+Havola: https://raw.githubusercontent.com/sanjartolibjanov/birga.oyna/main/ertaga/qor-reels-5.mp4
