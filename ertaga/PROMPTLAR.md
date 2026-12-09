@@ -179,3 +179,39 @@ Boshida oddiy kurak — keyin yangi anjomlar va mashinalar! 💪
 ```
 
 Havola: https://raw.githubusercontent.com/sanjartolibjanov/birga.oyna/main/ertaga/qor-reels-3.mp4
+
+## 5. «Mana bu o'yinda» — qor (4-video) — `qor-reels-4.mp4`
+
+Uzunligi 24 s. 20:30 dagi post uchun (qor-reels-2 o'rniga). Oxirgi jumla profil sahnasi ustida aytiladi.
+
+**Ovoz uchun matn (prompt):**
+
+> Mana bu o'yinda do'stlaringiz bilan birga qor tozalab, pul yig'asiz! Viloyatingizni va tumaningizni tanlang, do'stlaringizni chaqiring. Avval oddiy kurak bilan boshlaysiz, keyin yig'gan pulingizga katta qor tozalash mashinalarini sotib olasiz. Do'stlar bilan birga — tezroq va qiziqroq! O'yinga qo'shilish uchun hoziroq kommentga plyus qoldiring yoki profildagi havolani bosing!
+
+**Sahnalar:**
+
+| Vaqt | Ekranda |
+|---|---|
+| 0–2.2 s | O'zbekiston bayrog'i, kamera markaziy maydonga tushadi, do'stlar qor olib kelyapti |
+| 2.2–4.3 s | Qor pechkaga tashlanadi, pul hisoblagichi o'sadi |
+| 4.3–8.4 s | Tanlash oynasi: Toshkent → Yunusobod, «Do'stlarni chaqirish» ro'yxati |
+| 8.4–10.6 s | Xasan akaning moshkichirisi yonida oddiy kurak bilan |
+| 10.6–13.6 s | Mashinalar qatori narxlari bilan (Labo 2.5 mln … Tog' mashinasi 45 mln) |
+| 13.6–15.2 s | «✅ Sotib olindi!» — Tog' mashinasi yo'lga chiqadi |
+| 15.2–18.25 s | Tepadan: 4 do'stning mashinasi bayroq atrofida aylanib qor tozalaydi |
+| 18.25–24.15 s | Profil sahnasi: kommentda «+», barmoq havolani bosadi |
+
+**Instagram matni:**
+
+```
+❄️ Do'stlar bilan birga qor tozalab, pul yig'amiz!
+
+Tumaningizni tanlang, do'stlaringizni chaqiring 👥
+Avval kurak, keyin katta qor tozalash mashinalari 🚜💰
+
+👉 O'ynash uchun kommentga + yozing yoki profildagi havolani bosing 👇
+
+#telegramoyin #oyinlar #dostlarbilan #uzbekistan #qor #toshkent #reels #mashina #oʻyin #qish
+```
+
+Havola: https://raw.githubusercontent.com/sanjartolibjanov/birga.oyna/main/ertaga/qor-reels-4.mp4
