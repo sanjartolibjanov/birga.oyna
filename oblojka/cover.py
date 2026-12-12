@@ -1,6 +1,7 @@
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 src,title,part,out=sys.argv[1:5]
+bottom=sys.argv[5] if len(sys.argv)>5 else 'QISM'
 W,H=1080,1920
 im=Image.open(src).convert('RGB')
 s=max(W/im.width,H/im.height); im=im.resize((round(im.width*s),round(im.height*s)),Image.LANCZOS)
@@ -20,5 +21,5 @@ def text(y,t,size,fill,stroke=0):
     ImageDraw.Draw(im).text(((W-w)/2,y),t,font=f,fill=(255,255,255) if stroke else fill,stroke_width=stroke,stroke_fill=fill)
 text(560,title,96,(235,235,235))
 text(760,part,300,(220,20,20))
-text(1130,"QISM",210,(220,20,20))
+if bottom: text(1130,bottom,210,(220,20,20))
 im.save(out,quality=92)
